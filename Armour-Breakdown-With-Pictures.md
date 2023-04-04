@@ -1,6 +1,7 @@
 ### OVERVIEW
 All right so this is a full Breakdown of how armor works and what you need to know to make it.
 
+### Clear Armour
 https://pastebin.com/Wgskzqt2
 This is the base armor, This armor code will not show anything when you make the item, [this](https://i.imgur.com/c3NcWkl.png) is basically an invisible armor (only the armor is not shown).
 To explain the code a little bit, 
@@ -8,17 +9,18 @@ To explain the code a little bit,
 ```author="belhun";``` this just lets anyone who looks at the armor know belhun(me) made it you can change belhun for your name.
 ```displayName="[ARMCO] test";``` everything in between the Quotation Marks is what is shown, We usually will always put [ARMCO] so our mod stuff is shown at the top of the arsenals then name the armor appropriately so if you where making the armor for Alpha Rifleman then it would be called "[ARMCO] Alpha (Rifleman)" or medical I would "[ARMCO] Alpha (Medical)"
 
-Now onto     
+### DiddenSelections 
 hiddenSelections[]={
 hiddenSelections is all about what bit is being shown on the armor or more so what is not shown on the armor. so for example in the Pastebin about you will see that I have ```"A_Ghillie",``` and ```"A_Base",``` these are the names of each of the pieces on the amour model, and the code above has EVERY piece of armor that is able to be part of the armor. 
 
+### Basic Armour
 now the basic armor code looks more like this
 https://pastebin.com/YwzHcWLM
 in this Pastebin, the armor looks more like [this](https://i.imgur.com/ZAQwMc9.png ). now to add these armor bits to show up is by removing them from the armor bits from hiddenSelections. the bits that have been removed are ```A_Base, A_ChestArmor, A_ShinArmorLeft, A_ShinArmorRight, A_ThighArmorLeft, A_ThighArmorRight ```
 
 when you are removing the armor code to add the armor pieces to the armor your making you have to make sure to remove it from both hiddenSelections. else there is a chance it wont work(am not sure of this tbh)
 
-Armor Breakdown
+### Armor Breakdown
 This area is for all the options the M52A Armour have in hiddenSelections. Just for a point when doing armor you have to remove the code bit from the hidden selection and it will show it on the amour. so you remove what you want from the hidden selections other than the camo bit
 - `A_base` = [front img](https://i.imgur.com/zzgcpmA.png) [back img](https://i.imgur.com/8X1WsjV.png)
 - `A_ChestArmor` = [front img](https://i.imgur.com/1aP15da.png)
