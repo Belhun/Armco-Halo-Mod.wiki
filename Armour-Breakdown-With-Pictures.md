@@ -9,7 +9,7 @@ To explain the code a little bit,
 ```author="belhun";``` this just lets anyone who looks at the armor know belhun(me) made it you can change belhun for your name.
 ```displayName="[ARMCO] test";``` everything in between the Quotation Marks is what is shown, We usually will always put [ARMCO] so our mod stuff is shown at the top of the arsenals then name the armor appropriately so if you where making the armor for Alpha Rifleman then it would be called "[ARMCO] Alpha (Rifleman)" or medical I would "[ARMCO] Alpha (Medical)"
 
-### DiddenSelections 
+### HiddenSelections 
 hiddenSelections[]={
 hiddenSelections is all about what bit is being shown on the armor or more so what is not shown on the armor. so for example in the Pastebin about you will see that I have ```"A_Ghillie",``` and ```"A_Base",``` these are the names of each of the pieces on the amour model, and the code above has EVERY piece of armor that is able to be part of the armor. 
 
